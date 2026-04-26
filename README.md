@@ -26,6 +26,9 @@ Deney 4'te (lr=5e-4, gamma=0.95) gözlemlenmiştir.
 - `notebook.ipynb` - Colab notebook
 - `deney1_grafik.png` - Deney 1 öğrenme eğrisi
 - `karsilastirma_grafigi.png` - 4 deney karşılaştırması
+  
+  ## Linkler
+- 📹 YouTube: https://youtu.be/h7r9cKfA6p0
 
 - ## Etiketler
 #YZR502 #ReinforcementLearning #Robotics #PPO #MiniGrid
